@@ -8,7 +8,7 @@ Any parameter in [squareBrackets] is optional.
 ## Non-OP Commands
 
 ### Area
-Usage: /lm area \<areaName\>
+Usage: /lm area [areaName]
 
 Displays details about the area.
 
